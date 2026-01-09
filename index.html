@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Cost Tracker</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Cloud Cost Tracker</h1>
+    <p>Estimate and track your monthly cloud expenses</p>
+</header>
+
+<main>
+    <section class="input-section">
+        <h2>Enter Monthly Costs (€)</h2>
+
+        <label for="aws">AWS</label>
+        <input type="number" id="aws" placeholder="AWS cost">
+
+        <label for="azure">Azure</label>
+        <input type="number" id="azure" placeholder="Azure cost">
+
+        <label for="gcp">GCP</label>
+        <input type="number" id="gcp" placeholder="GCP cost">
+
+        <label for="other">Other</label>
+        <input type="number" id="other" placeholder="Other costs">
+
+        <button id="calculateBtn">Calculate Total</button>
+    </section>
+
+    <section class="result-section">
+        <h2>Total Monthly Cost</h2>
+        <p id="totalCost">€0</p>
+    </section>
+</main>
+
+<footer>
+    <p>Academic Project – Cloud Cost Awareness</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
